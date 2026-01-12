@@ -1,4 +1,4 @@
-import { Project, TechStack, Experiences, Certificate } from "@/types";
+import { TechStack, Experiences, Certificate } from "@/types";
 
 export const dummyProjects = [
   {
