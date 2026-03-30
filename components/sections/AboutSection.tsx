@@ -52,8 +52,8 @@ export default function AboutSection() {
           </h3>
 
           <p className="text-gray-700 mb-8 leading-relaxed font-text">
-            Saya adalah mahasiswa D4-Rekayasa Perangkat Lunak sekaligus
-            programmer Laravel yang memiliki rasa ingin tahu tinggi terhadap
+            Saya adalah Lulusan Sistem Informasi sekaligus
+            programmer yang memiliki rasa ingin tahu tinggi terhadap
             teknologi yang digunakan oleh website profesional.
           </p>
 

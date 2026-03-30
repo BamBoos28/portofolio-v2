@@ -626,7 +626,7 @@ export const PROJECTS = [
     ],
     techStack: ["laravel", "blade", "mysql"],
   },
-    {
+  {
     id: 14,
     name: "Lamp Tower",
     category: "Other",
@@ -638,6 +638,35 @@ export const PROJECTS = [
       { url: "lamp/3.png", alt: "3D" },
     ],
     techStack: ["inventor"],
+  },
+  {
+    id: 15,
+    name: "Website GIS",
+    category: "Website",
+    description:
+      "Website berbasis GIS untuk menampilkan dan menganalisis data geografis secara interaktif melalui peta digital.",
+    image: [
+      { url: "gis/1.png", alt: "dashboard" },
+      { url: "gis/2.png", alt: "lahan" },
+      { url: "gis/3.png", alt: "peta" },
+      { url: "gis/4.png", alt: "dataset" },
+      { url: "gis/5.png", alt: "wilayah" },
+    ],
+    techStack: ["laravel", "blade", "mysql"],
+  },
+  {
+    id: 16,
+    name: "Website algoritma SAW",
+    category: "Website",
+    description:
+      "Website sistem pendukung keputusan menggunakan metode SAW untuk membantu menentukan pilihan terbaik berdasarkan berbagai kriteria.",
+    image: [
+      { url: "pilihan/1.png", alt: "dashboard" },
+      { url: "pilihan/2.png", alt: "user" },
+      { url: "pilihan/3.png", alt: "kriteria" },
+      { url: "pilihan/4.png", alt: "alternatif" },
+    ],
+    techStack: ["laravel", "blade", "mysql"],
   },
 ];
 
