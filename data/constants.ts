@@ -248,7 +248,6 @@ export const techStacks: TechStack[] = [
   },
 ];
 
-// --- Data Dummy ---
 export const educations: Experiences[] = [
   {
     id: "edu1",
@@ -263,6 +262,18 @@ export const educations: Experiences[] = [
     ],
   },
   {
+    id: "exp2", // atau "edu_blk"
+    year: "2020",
+    title: "Kejuruan Operator Komputer – UPTD BLK Pati",
+    description:
+      "Pelatihan intensif dalam penggunaan Microsoft Office untuk menunjang pekerjaan administratif dan analisis data.",
+    points: [
+      "Menguasai Word, Excel, dan PowerPoint untuk dokumen dan laporan profesional.",
+      "Meningkatkan kemampuan pengolahan data dan presentasi dinamis.",
+      "Mengembangkan efisiensi kerja melalui penggunaan fitur lanjutan Office.",
+    ],
+  },
+  {
     id: "edu2",
     year: "2020",
     title: "S1 - Sistem Informasi",
@@ -272,6 +283,19 @@ export const educations: Experiences[] = [
       "Mempelajari pengembangan web dan teknologi digital.",
       "Fokus pada pembuatan aplikasi berbasis web.",
       "Tertarik pada data, desain antarmuka, dan pengalaman pengguna.",
+    ],
+  },
+  {
+    id: "edu3",
+    year: "2026",
+    title:
+      "Pelatihan Bela Negara & Manajerial SPPI Batch 2 – Rindam IV/Diponegoro Magelang",
+    description:
+      "Mengikuti pendidikan dan pelatihan kepemimpinan, disiplin, bela negara, serta manajemen organisasi dalam program SPPI Batch 2.",
+    points: [
+      "Membangun kedisiplinan, ketahanan mental, kerja sama tim, dan kepemimpinan di lingkungan militer Rindam IV/Diponegoro.",
+      "Mempelajari manajemen operasional, pengambilan keputusan taktis, dan etika profesional.",
+      "Mengintegrasikan nilai-nilai bela negara dalam tata kelola organisasi dan tanggung jawab manajerial.",
     ],
   },
 ];
@@ -291,18 +315,6 @@ export const experiences: Experiences[] = [
     ],
   },
   {
-    id: "exp2",
-    year: "2020",
-    title: "Kejuruan Operator Komputer – UPTD BLK Pati",
-    description:
-      "Pelatihan intensif dalam penggunaan Microsoft Office untuk menunjang pekerjaan administratif dan analisis data.",
-    points: [
-      "Menguasai Word, Excel, dan PowerPoint untuk dokumen dan laporan profesional.",
-      "Meningkatkan kemampuan pengolahan data dan presentasi dinamis.",
-      "Mengembangkan efisiensi kerja melalui penggunaan fitur lanjutan Office.",
-    ],
-  },
-  {
     id: "exp3",
     year: "2023",
     title: "Pelatihan Kerja Lapangan – Setiajaya Computer",
@@ -316,7 +328,7 @@ export const experiences: Experiences[] = [
   },
   {
     id: "exp4",
-    year: "2024 - Sekarang",
+    year: "2024 - 2026", // Diperbarui karena 2026 mulai bekerja sebagai IT Developer
     title: "Staff Gudang – Distribusi Barang",
     description:
       "Bertanggung jawab atas pemantauan, pengecekan, dan pengelolaan barang di gudang untuk memastikan proses distribusi berjalan lancar.",
@@ -324,6 +336,19 @@ export const experiences: Experiences[] = [
       "Memantau dan mengecek barang yang masuk ke kontainer sebelum dikirim ke distributor.",
       "Melakukan pengecekan stok dan kondisi barang secara berkala.",
       "Menerapkan sistem FIFO untuk memastikan rotasi stok berjalan sesuai prosedur.",
+    ],
+  },
+  {
+    id: "exp5",
+    year: "2026",
+    title: "IT Developer – CV Aliansyah",
+    description:
+      "Bertanggung jawab atas pengembangan, pemeliharaan, dan optimalisasi sistem serta aplikasi internal untuk mendukung operasional bisnis perusahaan.",
+    points: [
+      "Merancang, mengembangkan, dan memelihara aplikasi/sistem berbasis web sesuai kebutuhan perusahaan.",
+      "Mengintegrasikan database dan memastikan keamanan serta performa sistem yang andal.",
+      "Berkolaborasi dengan tim untuk menganalisis kebutuhan teknis dan menghadirkan solusi teknologi yang efisien.",
+      "Melakukan troubleshooting, debugging, serta pemeliharaan rutin infrastruktur perangkat lunak perusahaan.",
     ],
   },
 ];
@@ -701,19 +726,39 @@ export const certificates: Certificate[] = [
     hueA: 100,
     hueB: 150,
   },
-  // Menambahkan dua entri lagi untuk 5.jpg dan 6.jpg
   {
     id: 5,
     image: "/sertifikat/5.jpg",
-    title: "Pelatihan Berbasis Kompetensi Kejuruan Operator Komuter", // Ganti dengan judul yang sesuai
+    title: "Pelatihan Berbasis Kompetensi Kejuruan Operator Komputer",
     hueA: 280,
     hueB: 330,
   },
   {
     id: 6,
     image: "/sertifikat/6.jpg",
-    title: "Ujian Kompetensi Keahlian oleh PT Dua Kelinci", // Ganti dengan judul yang sesuai
+    title: "Ujian Kompetensi Keahlian oleh PT Dua Kelinci",
     hueA: 10,
     hueB: 50,
+  },
+  {
+    id: 7,
+    image: "/sertifikat/7.jpg",
+    title: "Sertifikat Pelatihan Manajerial – SPPI Batch 2",
+    hueA: 180,
+    hueB: 220,
+  },
+  {
+    id: 8,
+    image: "/sertifikat/8.jpg",
+    title: "Sertifikat Bela Negara – Rindam IV/Diponegoro Magelang",
+    hueA: 120,
+    hueB: 165,
+  },
+  {
+    id: 9,
+    image: "/sertifikat/9.jpg",
+    title: "Sertifikat Pengalaman Kerja IT Developer – CV Aliansyah",
+    hueA: 220,
+    hueB: 270,
   },
 ];
